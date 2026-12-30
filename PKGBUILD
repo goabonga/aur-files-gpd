@@ -14,7 +14,7 @@ checkdepends=('python')
 options=('!debug')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
 # First release: run updpkgsums once v$pkgver is published on GitHub.
-sha256sums=('SKIP')
+sha256sums=('1c38619801570474320f37fa23c93f25ef0f4c099fb2550ef5a84110cb1c3e68')
 
 build() {
   cd "$pkgname-$pkgver"

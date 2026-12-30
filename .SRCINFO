@@ -23,6 +23,6 @@ pkgbase = files-gpd
 	depends = libstdc++
 	options = !debug
 	source = files-gpd-0.1.0.tar.gz::https://github.com/goabonga/files-gpd/archive/refs/tags/v0.1.0.tar.gz
-	sha256sums = SKIP
+	sha256sums = 1c38619801570474320f37fa23c93f25ef0f4c099fb2550ef5a84110cb1c3e68
 
 pkgname = files-gpd
